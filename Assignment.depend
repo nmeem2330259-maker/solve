@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\admin\desktop\assignment\main.cpp
+	<iostream>
+
+1785158814 source:c:\users\admin\desktop\assignment\prb1.cpp
+	<iostream>
+	<vector>
+
+1785159805 source:c:\users\admin\desktop\assignment\prb2.cpp
+	<iostream>
+	<vector>
+
